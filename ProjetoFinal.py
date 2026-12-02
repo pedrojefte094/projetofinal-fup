@@ -87,6 +87,8 @@ while True:
 
     elif opc == 6:
         cabecalho('Alugar Veículo')
+        print("Veículos disponíveis:")
+        print()
         
         if listardisponiveis (veiculos):
             
@@ -99,6 +101,8 @@ while True:
 
     elif opc == 7:
         cabecalho('Devolver Veículo')
+        print("Veículos alugados:")
+        print()
         
         if listaralugados (veiculos):
             
@@ -120,7 +124,7 @@ while True:
         
         salvardados(veiculos, cont)
         print('Dados salvos com sucesso!')
-    
+        sleep(5)
     
     elif opc == 0:
         print('Saindo Do Sistema...')

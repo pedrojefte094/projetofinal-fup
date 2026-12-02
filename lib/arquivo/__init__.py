@@ -71,6 +71,8 @@ def removerveiculo(veiculos, busca):
         
         if veiculo ['Id'] == busca:
             veiculos.remove(veiculo)
+            print("Veículo removido com sucesso!")
+            print()
             break
 
 
