@@ -1,3 +1,11 @@
-5002
-1;Fiat;Toro;2022;PMW1777;Preto;450.0;True;
-2;Chevrolet;Onix;2022;PWS1534;Branco;300.0;True;
+11
+1;Toyota;Corolla;2022;ABC1D23;Preto;180.0;True;
+2;Chevrolet;Onix;2023;DEF2G45;Branco;120.0;True;
+3;Volkswagen;Polo;2021;HIJ3K67;Prata;140.0;True;
+4;Honda;Civic;2024;LMN4O89;Cinza;220.0;True;
+5;Fiat;Argo;2022;PQR5S12;Vermelho;110.0;True;
+6;Hyundai;HB20;2023;TUV6W34;Branco;130.0;True;
+7;Jeep;Renegade;2022;XYZ7A56;Preto;200.0;True;
+8;Renault;Kwid;2021;BCD8E78;Azul;90.0;True;
+9;Nissan;Kicks;2024;FGH9I12;Branco;190.0;True;
+10;Ford;Ranger;2023;JKL0M34;Prata;280.0;True;
